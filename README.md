@@ -2,7 +2,7 @@
 
 Play chess against a Prism app that never accepts or plays an illegal move.
 
-**Play it:** https://humuhumu33.github.io/prism-legal-chess/
+**Play it:** https://trinityinvestor.github.io/prism-legal-chess/
 
 The page loads one file, `app.holo`, checks its fingerprint in your browser,
 and sends every move to it. The board draws what the app answers and judges

@@ -1,7 +1,7 @@
 {
   "name": "Legal chess",
   "shortName": "Chess",
-  "live": "https://humuhumu33.github.io/prism-legal-chess/",
+  "live": "https://trinityinvestor.github.io/prism-legal-chess/",
   "purpose": "Play chess against an app that never accepts or plays an illegal move. Every move goes to the verified holo in your browser; it checks your move against the legal moves of the position, plays it, and answers with its own reply. It looks two moves ahead, so it is a modest opponent.",
   "inputLabel": "Position and move",
   "placeholder": "70-character position, a space, a move such as e2e4",
@@ -93,13 +93,13 @@
   "attestations": {
     "proof": {
       "id": "f4a6021de2acd2c6e29923d4e2803ee7084f05ef438f4d5104c90b6500c3bc09",
-      "url": "https://github.com/humuhumu33/prism-legal-chess/actions/workflows/bootstrap.yml"
+      "url": "https://github.com/trinityinvestor/prism-legal-chess/actions/workflows/bootstrap.yml"
     },
     "build": {
       "id": "printed by prismpm verify in every pages run",
-      "url": "https://github.com/humuhumu33/prism-legal-chess/actions/workflows/pages.yml"
+      "url": "https://github.com/trinityinvestor/prism-legal-chess/actions/workflows/pages.yml"
     }
   },
-  "repository": "https://github.com/humuhumu33/prism-legal-chess",
-  "report": "https://github.com/humuhumu33/prism-legal-chess/blob/main/TEMPLATE-VERIFICATION.md"
+  "repository": "https://github.com/trinityinvestor/prism-legal-chess",
+  "report": "https://github.com/trinityinvestor/prism-legal-chess/blob/main/TEMPLATE-VERIFICATION.md"
 }
